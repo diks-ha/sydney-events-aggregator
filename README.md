@@ -182,6 +182,7 @@ This guide covers deploying both the Backend and Frontend to production.
      - Start Command: `npm start`
      - Plan: `Free`
 
+
 3. **Set Environment Variables**
    - Add these in Render dashboard:
      - `PORT`: `5000`
